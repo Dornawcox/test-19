@@ -1,0 +1,164 @@
+[
+  {
+    "id": "regen-un-sti-forum-2025-05-06",
+    "title": "UN Science, Technology & Innovation Forum \u2014 presentation",
+    "start": "2025-05-06T00:00:00Z",
+    "end": "2025-05-06T23:59:00Z",
+    "timezone": "UTC",
+    "location": "New York, USA",
+    "url": "https://www.regen.foundation/#news",
+    "source": "Regen Foundation",
+    "tags": [
+      "Talk",
+      "UN",
+      "Regen Foundation"
+    ]
+  },
+  {
+    "id": "regen-r30-roundtable-2025-05-12",
+    "title": "R3.0 Bioregional Governance Roundtable \u2014 core patterns and concepts (Austin Wade Smith)",
+    "start": "2025-05-12T00:00:00Z",
+    "end": "2025-05-12T23:59:00Z",
+    "timezone": "UTC",
+    "location": "New York, USA",
+    "url": "https://www.linkedin.com/",
+    "source": "Regen Foundation",
+    "tags": [
+      "Roundtable",
+      "Regen Foundation"
+    ]
+  },
+  {
+    "id": "regen-biofi-cascadia-2025-05-18",
+    "title": "BioFi Cascadia \u2014 \"Living Covenants in Theory and Practice\" (Austin Wade Smith)",
+    "start": "2025-05-18T00:00:00Z",
+    "end": "2025-05-19T23:59:00Z",
+    "timezone": "UTC",
+    "location": "Seattle, WA, USA",
+    "url": "https://www.cascadiabiofi.org/",
+    "source": "Regen Foundation",
+    "tags": [
+      "Conference",
+      "Regen Foundation"
+    ]
+  },
+  {
+    "id": "regen-blockchain-ubc-2025-06-12",
+    "title": "Blockchain@UBC \u2014 \"Living Covenants and Protocols of Interdependence\" (Austin Wade Smith)",
+    "start": "2025-06-12T17:00:00Z",
+    "end": "2025-06-12T18:30:00Z",
+    "timezone": "UTC",
+    "location": "Online",
+    "url": "https://ubc.zoom.us/",
+    "source": "Regen Foundation",
+    "tags": [
+      "Talk",
+      "Online",
+      "Regen Foundation"
+    ]
+  },
+  {
+    "id": "regen-network-nations-emergent-2025-07-14",
+    "title": "\u201cNetwork Nations\u201d at Emergent Lakefront Stockholm",
+    "start": "2025-07-14T00:00:00Z",
+    "end": "2025-07-20T23:59:00Z",
+    "timezone": "UTC",
+    "location": "Stockholm, Sweden",
+    "url": "https://www.regen.foundation/#news",
+    "source": "Regen Foundation",
+    "tags": [
+      "Conference",
+      "Regen Foundation"
+    ]
+  },
+  {
+    "id": "akc-land-steward-session-1-2026-02-13",
+    "title": "Land Steward & Cultural Data Preservation \u2014 Virtual Session 1",
+    "start": "2026-02-13T16:00:00Z",
+    "end": "2026-02-13T17:30:00Z",
+    "timezone": "UTC",
+    "location": "Virtual",
+    "url": "https://luma.com/event/manage/evt-5WGJ3HKFss7sRuo",
+    "source": "AKC",
+    "tags": [
+      "Virtual session",
+      "Cultural data",
+      "Stewardship"
+    ],
+    "description": "A participatory mapping session focused on protocols, reciprocity, and stewardship needs. (Times shown in UTC in the month view.)"
+  },
+  {
+    "id": "akc-land-steward-session-2-2026-02-14",
+    "title": "Land Steward & Cultural Data Preservation \u2014 Virtual Session 2",
+    "start": "2026-02-14T02:00:00Z",
+    "end": "2026-02-14T03:30:00Z",
+    "timezone": "UTC",
+    "location": "Virtual",
+    "url": "https://luma.com/event/manage/evt-pnHS2zC7em79kVm",
+    "source": "AKC",
+    "tags": [
+      "Virtual session",
+      "Cultural data",
+      "Stewardship"
+    ],
+    "description": "Second session time for the participatory mapping session focused on protocols, reciprocity, and stewardship needs."
+  },
+  {
+    "id": "akc-ai-impact-summit-2026-02-16",
+    "title": "AI Impact Summit \u2014 New Delhi (and AI Commons House side events)",
+    "start": "2026-02-16T00:00:00Z",
+    "end": "2026-02-20T23:59:00Z",
+    "timezone": "UTC",
+    "location": "New Delhi, India",
+    "url": "https://impact.indiaai.gov.in/",
+    "source": "AKC",
+    "tags": [
+      "Summit",
+      "AI",
+      "Commons"
+    ],
+    "description": "A multi-day summit in New Delhi, India, with related side events including AI Commons House."
+  },
+  {
+    "id": "goat-calendar",
+    "title": "GOAT calendar \u2014 browse upcoming GOAT events",
+    "start": "2026-02-25T17:00:00Z",
+    "end": "2026-02-25T17:30:00Z",
+    "timezone": "UTC",
+    "location": "Online",
+    "url": "https://goatech.org/calendar/",
+    "source": "GOAT",
+    "tags": [
+      "Calendar"
+    ],
+    "description": "Open the GOAT calendar for the latest listings. (Automated feed parsing can be enabled in the repo later.)"
+  },
+  {
+    "id": "giaa-upcoming-events",
+    "title": "GIAA upcoming events \u2014 browse the current schedule",
+    "start": "2026-02-26T17:00:00Z",
+    "end": "2026-02-26T17:30:00Z",
+    "timezone": "UTC",
+    "location": "Online",
+    "url": "https://www.gia-agroecology.org/",
+    "source": "GIAA",
+    "tags": [
+      "Calendar"
+    ],
+    "description": "Open GIAA\u2019s site for the latest upcoming events. (Automated feed parsing can be enabled in the repo later.)"
+  },
+  {
+    "id": "farmhack-events",
+    "title": "Farm Hack \u2014 browse events and community gatherings",
+    "start": "2026-02-27T17:00:00Z",
+    "end": "2026-02-27T17:30:00Z",
+    "timezone": "UTC",
+    "location": "Online",
+    "url": "https://farmhack.org/",
+    "source": "FARMHACK",
+    "tags": [
+      "Community"
+    ],
+    "description": "Open Farm Hack for community events and updates."
+  }
+]
